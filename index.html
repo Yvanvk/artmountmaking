@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artmounmaking | Bespoke Leather Furniture & Artisanal Accessories</title>
+    <meta name="description" content="Artmounmaking crafts bespoke leather furniture, architectural leatherwork, and timeless accessories.">
+    
+    <!-- Google Fonts: Playfair Display (Luxe/Editorial) & Plus Jakarta Sans (Moderne/Lisible) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (CDN pour mise en page rapide sans configuration) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        leather: '#8B4513',      /* Cognac profond */
+                        leatherDark: '#5C2D0C',  /* Brun foncé */
+                        sand: '#F7F4EF',         /* Crème naturel */
+                        charcoal: '#1C1917',     /* Noir chaud */
+                        taupe: '#78716C'         /* Gris chaud */
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-sand text-charcoal font-sans antialiased selection:bg-leather selection:text-white">
+
+    <!-- NAVIGATION -->
+    <header class="fixed w-full top-0 z-50 bg-sand/90 backdrop-blur-md border-b border-charcoal/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="font-serif text-2xl tracking-wider uppercase font-semibold text-charcoal">
+                Artmounmaking
+            </a>
+            <nav class="hidden md:flex space-x-8 text-sm uppercase tracking-widest text-taupe">
+                <a href="#collections" class="hover:text-leather transition">Collections</a>
+                <a href="#craftsmanship" class="hover:text-leather transition">Craftsmanship</a>
+                <a href="#bespoke" class="hover:text-leather transition">Bespoke</a>
+                <a href="#contact" class="hover:text-leather transition">Contact</a>
+            </nav>
+            <a href="#contact" class="border border-charcoal px-5 py-2 text-xs uppercase tracking-widest hover:bg-charcoal hover:text-sand transition">
+                Inquire
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <p class="text-xs uppercase tracking-[0.25em] text-leather font-semibold">
+                    Handcrafted Excellence
+                </p>
+                <h1 class="font-serif text-5xl md:text-6xl leading-tight text-charcoal">
+                    Timeless Leather Furniture & Artisanal Creations
+                </h1>
+                <p class="text-taupe text-lg font-light leading-relaxed max-w-lg">
+                    At Artmounmaking, we blend traditional saddlery techniques with contemporary design to create heirloom furniture, architectural pieces, and refined leather accessories.
+                </p>
+                <div class="pt-4 flex flex-wrap gap-4">
+                    <a href="#collections" class="bg-charcoal text-sand px-8 py-4 text-xs uppercase tracking-widest hover:bg-leather transition">
+                        Explore Creations
+                    </a>
+                    <a href="#bespoke" class="border border-charcoal/30 text-charcoal px-8 py-4 text-xs uppercase tracking-widest hover:border-charcoal transition">
+                        Custom Orders
+                    </a>
+                </div>
+            </div>
+            <!-- Image principale (Remplacer le src par votre propre photo) -->
+            <div class="relative aspect-[4/5] bg-stone-200 overflow-hidden shadow-2xl">
+                <img 
+                    src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=80" 
+                    alt="Handcrafted leather armchair by Artmounmaking" 
+                    class="w-full h-full object-cover"
+                >
+            </div>
+        </div>
+    </section>
+
+    <!-- COLLECTIONS / EXPERTISES -->
+    <section id="collections" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <p class="text-xs uppercase tracking-[0.2em] text-leather mb-3">Our Portfolio</p>
+                <h2 class="font-serif text-4xl text-charcoal">Signature Creations</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Carte 1 : Mobilier -->
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] overflow-hidden bg-stone-100 mb-5">
+                        <img 
+                            src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=800&q=80" 
+                            alt="Leather Furniture" 
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        >
+                    </div>
+                    <h3 class="font-serif text-2xl mb-2">Leather Furniture</h3>
+                    <p class="text-taupe text-sm leading-relaxed">
+                        Lounge chairs, benches, headboards, and upholstered seating crafted with full-grain vegetable-tanned hides.
+                    </p>
+                </div>
+
+                <!-- Carte 2 : Décoration & Architecture -->
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] overflow-hidden bg-stone-100 mb-5">
+                        <img 
+                            src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" 
+                            alt="Interior Leatherwork" 
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        >
+                    </div>
+                    <h3 class="font-serif text-2xl mb-2">Interior & Architectural</h3>
+                    <p class="text-taupe text-sm leading-relaxed">
+                        Leather-wrapped handrails, wall panels, desk blotters, and bespoke decorative accents for refined spaces.
+                    </p>
+                </div>
+
+                <!-- Carte 3 : Accessoires -->
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] overflow-hidden bg-stone-100 mb-5">
+                        <img 
+                            src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80" 
+                            alt="Leather Accessories" 
+                            class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        >
+                    </div>
+                    <h3 class="font-serif text-2xl mb-2">Artisanal Accessories</h3>
+                    <p class="text-taupe text-sm leading-relaxed">
+                        Hand-stitched bags, travel cases, trays, and everyday objects designed to develop a rich patina over time.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SAVOIR-FAIRE (CRAFTSMANSHIP) -->
+    <section id="craftsmanship" class="py-24 bg-charcoal text-sand">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="aspect-square overflow-hidden">
+                <img 
+                    src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80" 
+                    alt="Leather crafting tools" 
+                    class="w-full h-full object-cover opacity-90"
+                >
+            </div>
+            <div class="space-y-6">
+                <p class="text-xs uppercase tracking-[0.25em] text-leather">The Workshop</p>
+                <h2 class="font-serif text-4xl leading-snug">
+                    Honoring the Material, Mastering the Detail
+                </h2>
+                <p class="text-stone-300 font-light leading-relaxed">
+                    Every piece leaving the Artmounmaking studio tells a story of patience and precision. We source ethically produced, full-grain European leathers and pair them with solid wood and brass hardware.
+                </p>
+                <ul class="space-y-3 text-sm text-stone-300 pt-2 border-t border-stone-700">
+                    <li>• 100% Full-grain & vegetable-tanned leathers</li>
+                    <li>• Traditional hand saddle-stitching</li>
+                    <li>• Made-to-order customization for architects & private clients</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- BESPOKE & CONTACT -->
+    <section id="bespoke" class="py-24 bg-sand">
+        <div id="contact" class="max-w-3xl mx-auto px-6 text-center">
+            <p class="text-xs uppercase tracking-[0.2em] text-leather mb-3">Bespoke Commissions</p>
+            <h2 class="font-serif text-4xl text-charcoal mb-6">Bring Your Project to Life</h2>
+            <p class="text-taupe mb-12 font-light">
+                Whether you are an interior designer looking for custom furniture or seeking a unique leather piece, get in touch to discuss dimensions, hides, and finishes.
+            </p>
+
+            <!-- Formulaire simple (Connecter à Formspree ou un script backend pour l'envoi) -->
+            <form action="#" method="POST" class="space-y-6 text-left bg-white p-8 md:p-12 shadow-sm border border-charcoal/5">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-taupe mb-2">Full Name</label>
+                        <input type="text" required placeholder="Jane Doe" class="w-full border-b border-stone-300 py-2 focus:outline-none focus:border-leather bg-transparent">
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-wider text-taupe mb-2">Email Address</label>
+                        <input type="email" required placeholder="jane@example.com" class="w-full border-b border-stone-300 py-2 focus:outline-none focus:border-leather bg-transparent">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs uppercase tracking-wider text-taupe mb-2">Project Type</label>
+                    <select class="w-full border-b border-stone-300 py-2 focus:outline-none focus:border-leather bg-transparent">
+                        <option>Bespoke Leather Furniture</option>
+                        <option>Interior / Architectural Leatherwork</option>
+                        <option>Accessories & Small Leather Goods</option>
+                        <option>Other Inquiry</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs uppercase tracking-wider text-taupe mb-2">Message & Specifications</label>
+                    <textarea rows="4" required placeholder="Tell us about your project..." class="w-full border-b border-stone-300 py-2 focus:outline-none focus:border-leather bg-transparent"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-charcoal text-sand py-4 text-xs uppercase tracking-widest hover:bg-leather transition">
+                    Send Inquiry
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-charcoal text-stone-400 py-12 border-t border-stone-800">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6 text-sm">
+            <div class="font-serif text-xl text-sand tracking-wider uppercase">
+                Artmounmaking
+            </div>
+            <div class="flex space-x-6 text-xs uppercase tracking-widest">
+                <a href="#" class="hover:text-sand transition">Instagram</a>
+                <a href="#" class="hover:text-sand transition">Pinterest</a>
+                <a href="mailto:contact@artmounmaking.com" class="hover:text-sand transition">contact@artmounmaking.com</a>
+            </div>
+            <p class="text-xs text-stone-500">
+                © 2026 Artmounmaking. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
